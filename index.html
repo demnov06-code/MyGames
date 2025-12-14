@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
@@ -397,8 +397,10 @@
         return;
       }
       
-      // Открываем игру в новой вкладке (обход CORS для локальных файлов)
-      window.open(url, '_blank');
+      modalTitle.textContent = title;
+      iframe.src = url;
+      modal.showModal();
+      document.body.style.overflow = 'hidden';
     }
 
     // Закрытие модалки
@@ -436,4 +438,4 @@
     });
   </script>
 </body>
-</html>
+</html>   
